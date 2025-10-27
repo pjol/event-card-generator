@@ -31,7 +31,7 @@ const printCards = async () => {
   const baseUrl = process.env.APP_BASE_URL
   console.log(baseUrl)
   const res = await fetch(baseUrl + "/events?event=" + eventId, {
-    headers: {"X-API-KEY": apiKey}
+    headers: {"X-Admin-Key": apiKey}
   });
   const codes = await res.json()
 
